@@ -1,7 +1,7 @@
 {
- "atualizado": "29/11/2026 18:17",
+ "atualizado": "01/12/2026 00:51",
  "conta": "radar15br",
- "posts_total": 298,
+ "posts_total": 300,
  "seguidores": [
   {
    "data": "2026-10-25",
@@ -146,9 +146,47 @@
   {
    "data": "2026-11-29",
    "seguidores": 12
+  },
+  {
+   "data": "2026-12-01",
+   "seguidores": 12
   }
  ],
  "posts": [
+  {
+   "id": "17997690258019011",
+   "data": "2026-12-01T03:05:10+0000",
+   "link": "https://www.instagram.com/p/DgY-PjQDv2w/",
+   "tipo": "Imagem",
+   "conteudo": "Jogo do dia",
+   "titulo": "13 jogos para o concurso 3843 — o que os dados mostram",
+   "concurso": 3843,
+   "estilo_legenda": "informativo",
+   "curtidas": 0,
+   "comentarios": 0,
+   "reach": 0,
+   "views": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
+  },
+  {
+   "id": "18646983046053915",
+   "data": "2026-12-01T03:04:50+0000",
+   "link": "https://www.instagram.com/reel/DgY-LitBq3n/",
+   "tipo": "Reel",
+   "conteudo": "Resultado",
+   "titulo": "RESULTADO do concurso 3841 — 10 acertos",
+   "concurso": 3841,
+   "estilo_legenda": null,
+   "curtidas": 0,
+   "comentarios": 0,
+   "reach": 0,
+   "views": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
+  },
   {
    "id": "18156898693547894",
    "data": "2026-11-28T10:13:16+0000",
@@ -1131,40 +1169,6 @@
    "comentarios": 0,
    "reach": 3,
    "views": 6,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 1
-  },
-  {
-   "id": "18500310169100096",
-   "data": "2026-10-25T02:05:40+0000",
-   "link": "https://www.instagram.com/p/De5mBasjllM/",
-   "tipo": "Imagem",
-   "conteudo": "Jogo do dia",
-   "titulo": "13 jogos para o concurso 3813 — o que os dados mostram",
-   "concurso": 3813,
-   "estilo_legenda": "informativo",
-   "curtidas": 1,
-   "comentarios": 0,
-   "reach": 2,
-   "views": 5,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 1
-  },
-  {
-   "id": "17882925465652173",
-   "data": "2026-10-25T01:54:41+0000",
-   "link": "https://www.instagram.com/p/De5kw72lmlM/",
-   "tipo": "Imagem",
-   "conteudo": "Jogo do dia",
-   "titulo": "13 jogos para o concurso 3813 — o que os dados mostram",
-   "concurso": null,
-   "estilo_legenda": null,
-   "curtidas": 1,
-   "comentarios": 0,
-   "reach": 2,
-   "views": 4,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1
