@@ -1,7 +1,7 @@
 {
- "atualizado": "02/12/2026 08:47",
+ "atualizado": "03/12/2026 12:52",
  "conta": "radar15br",
- "posts_total": 302,
+ "posts_total": 304,
  "seguidores": [
   {
    "data": "2026-10-25",
@@ -154,9 +154,47 @@
   {
    "data": "2026-12-02",
    "seguidores": 12
+  },
+  {
+   "data": "2026-12-03",
+   "seguidores": 12
   }
  ],
  "posts": [
+  {
+   "id": "17980794072148475",
+   "data": "2026-12-03T15:25:19+0000",
+   "link": "https://www.instagram.com/p/DgfciUQFK69/",
+   "tipo": "Imagem",
+   "conteudo": "Jogo do dia",
+   "titulo": "O placar aberto — concurso 3845",
+   "concurso": 3845,
+   "estilo_legenda": "prova_social",
+   "curtidas": 0,
+   "comentarios": 0,
+   "reach": 0,
+   "views": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
+  },
+  {
+   "id": "18130587449476549",
+   "data": "2026-12-03T15:25:02+0000",
+   "link": "https://www.instagram.com/reel/DgfcewDhDp0/",
+   "tipo": "Reel",
+   "conteudo": "Resultado",
+   "titulo": "RESULTADO do concurso 3844 — 10 acertos",
+   "concurso": 3844,
+   "estilo_legenda": null,
+   "curtidas": 0,
+   "comentarios": 0,
+   "reach": 0,
+   "views": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
+  },
   {
    "id": "18116726498224618",
    "data": "2026-12-02T11:18:43+0000",
@@ -166,13 +204,13 @@
    "titulo": "🎯 13 JOGOS PRONTOS — CONCURSO 3844",
    "concurso": 3844,
    "estilo_legenda": "chamativo",
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 3,
+   "views": 3,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 0
+   "total_interactions": 1
   },
   {
    "id": "18116951204199972",
@@ -183,13 +221,13 @@
    "titulo": "RESULTADO do concurso 3843 — 9 acertos",
    "concurso": 3843,
    "estilo_legenda": null,
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 3,
+   "views": 3,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 0
+   "total_interactions": 1
   },
   {
    "id": "17997690258019011",
@@ -202,8 +240,8 @@
    "estilo_legenda": "informativo",
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 1,
-   "views": 2,
+   "reach": 3,
+   "views": 5,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -219,8 +257,8 @@
    "estilo_legenda": null,
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 1,
-   "views": 1,
+   "reach": 3,
+   "views": 3,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -236,8 +274,8 @@
    "estilo_legenda": "chamativo",
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 1,
-   "views": 4,
+   "reach": 3,
+   "views": 6,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -253,8 +291,8 @@
    "estilo_legenda": null,
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 1,
-   "views": 2,
+   "reach": 3,
+   "views": 4,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -270,8 +308,8 @@
    "estilo_legenda": "informativo",
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 2,
-   "views": 2,
+   "reach": 3,
+   "views": 3,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -287,8 +325,8 @@
    "estilo_legenda": null,
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 3,
-   "views": 3,
+   "reach": 4,
+   "views": 4,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -304,8 +342,8 @@
    "estilo_legenda": "prova_social",
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 3,
-   "views": 4,
+   "reach": 4,
+   "views": 5,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -321,8 +359,8 @@
    "estilo_legenda": null,
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 2,
-   "views": 4,
+   "reach": 3,
+   "views": 5,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -338,8 +376,8 @@
    "estilo_legenda": "chamativo",
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 2,
-   "views": 2,
+   "reach": 3,
+   "views": 3,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -355,8 +393,8 @@
    "estilo_legenda": null,
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 2,
-   "views": 2,
+   "reach": 3,
+   "views": 3,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -1142,40 +1180,6 @@
    "saved": 0,
    "shares": 0,
    "total_interactions": 1
-  },
-  {
-   "id": "17872453611645078",
-   "data": "2026-10-25T07:35:43+0000",
-   "link": "https://www.instagram.com/p/De6LyvOFjbF/",
-   "tipo": "Imagem",
-   "conteudo": "Jogo do dia",
-   "titulo": "🎯 13 JOGOS PRONTOS — CONCURSO 3814",
-   "concurso": 3814,
-   "estilo_legenda": "chamativo",
-   "curtidas": 0,
-   "comentarios": 0,
-   "reach": 4,
-   "views": 6,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0
-  },
-  {
-   "id": "18132118675836107",
-   "data": "2026-10-25T07:35:23+0000",
-   "link": "https://www.instagram.com/reel/De6LvafCLo_/",
-   "tipo": "Reel",
-   "conteudo": "Resultado",
-   "titulo": "RESULTADO do concurso 3813 — 10 acertos",
-   "concurso": 3813,
-   "estilo_legenda": null,
-   "curtidas": 2,
-   "comentarios": 0,
-   "reach": 4,
-   "views": 11,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 2
   }
  ],
  "avisos": []
