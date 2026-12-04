@@ -1,7 +1,7 @@
 {
- "atualizado": "03/12/2026 12:52",
+ "atualizado": "04/12/2026 18:29",
  "conta": "radar15br",
- "posts_total": 304,
+ "posts_total": 306,
  "seguidores": [
   {
    "data": "2026-10-25",
@@ -158,9 +158,47 @@
   {
    "data": "2026-12-03",
    "seguidores": 12
+  },
+  {
+   "data": "2026-12-04",
+   "seguidores": 12
   }
  ],
  "posts": [
+  {
+   "id": "18659296405061849",
+   "data": "2026-12-04T03:07:46+0000",
+   "link": "https://www.instagram.com/p/Dggs7Twlv32/",
+   "tipo": "Imagem",
+   "conteudo": "Jogo do dia",
+   "titulo": "13 jogos para o concurso 3846 — o que os dados mostram",
+   "concurso": 3846,
+   "estilo_legenda": "informativo",
+   "curtidas": 0,
+   "comentarios": 0,
+   "reach": 1,
+   "views": 2,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
+  },
+  {
+   "id": "18122733233089908",
+   "data": "2026-12-04T03:07:27+0000",
+   "link": "https://www.instagram.com/reel/Dggs23kocGr/",
+   "tipo": "Reel",
+   "conteudo": "Resultado",
+   "titulo": "RESULTADO do concurso 3845 — 10 acertos",
+   "concurso": 3845,
+   "estilo_legenda": null,
+   "curtidas": 0,
+   "comentarios": 0,
+   "reach": 1,
+   "views": 2,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
+  },
   {
    "id": "17980794072148475",
    "data": "2026-12-03T15:25:19+0000",
@@ -172,8 +210,8 @@
    "estilo_legenda": "prova_social",
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 2,
+   "views": 3,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -189,8 +227,8 @@
    "estilo_legenda": null,
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 2,
+   "views": 2,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -1146,40 +1184,6 @@
    "saved": 0,
    "shares": 0,
    "total_interactions": 2
-  },
-  {
-   "id": "17997331953106421",
-   "data": "2026-10-27T06:28:53+0000",
-   "link": "https://www.instagram.com/p/De_NvJZFMSu/",
-   "tipo": "Imagem",
-   "conteudo": "Jogo do dia",
-   "titulo": "O placar aberto — concurso 3815",
-   "concurso": 3815,
-   "estilo_legenda": "prova_social",
-   "curtidas": 1,
-   "comentarios": 0,
-   "reach": 4,
-   "views": 10,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 1
-  },
-  {
-   "id": "17914247805543676",
-   "data": "2026-10-27T06:28:36+0000",
-   "link": "https://www.instagram.com/reel/De_NrtBEQxV/",
-   "tipo": "Reel",
-   "conteudo": "Resultado",
-   "titulo": "RESULTADO do concurso 3814 — 8 acertos",
-   "concurso": 3814,
-   "estilo_legenda": null,
-   "curtidas": 1,
-   "comentarios": 0,
-   "reach": 4,
-   "views": 8,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 1
   }
  ],
  "avisos": []
