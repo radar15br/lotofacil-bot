@@ -1,7 +1,7 @@
 {
- "atualizado": "04/12/2026 18:29",
+ "atualizado": "05/12/2026 18:17",
  "conta": "radar15br",
- "posts_total": 306,
+ "posts_total": 308,
  "seguidores": [
   {
    "data": "2026-10-25",
@@ -162,9 +162,47 @@
   {
    "data": "2026-12-04",
    "seguidores": 12
+  },
+  {
+   "data": "2026-12-05",
+   "seguidores": 13
   }
  ],
  "posts": [
+  {
+   "id": "18136365832823626",
+   "data": "2026-12-05T03:50:04+0000",
+   "link": "https://www.instagram.com/p/DgjWkCuEc-D/",
+   "tipo": "Imagem",
+   "conteudo": "Jogo do dia",
+   "titulo": "🎯 13 JOGOS PRONTOS — CONCURSO 3847",
+   "concurso": 3847,
+   "estilo_legenda": "chamativo",
+   "curtidas": 0,
+   "comentarios": 0,
+   "reach": 2,
+   "views": 3,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
+  },
+  {
+   "id": "17922059094550466",
+   "data": "2026-12-05T03:49:46+0000",
+   "link": "https://www.instagram.com/reel/DgjWgTBRAqj/",
+   "tipo": "Reel",
+   "conteudo": "Resultado",
+   "titulo": "RESULTADO do concurso 3846 — 9 acertos",
+   "concurso": 3846,
+   "estilo_legenda": null,
+   "curtidas": 0,
+   "comentarios": 0,
+   "reach": 3,
+   "views": 4,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
+  },
   {
    "id": "18659296405061849",
    "data": "2026-12-04T03:07:46+0000",
@@ -176,8 +214,8 @@
    "estilo_legenda": "informativo",
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 1,
-   "views": 2,
+   "reach": 3,
+   "views": 8,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -193,8 +231,8 @@
    "estilo_legenda": null,
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 1,
-   "views": 2,
+   "reach": 3,
+   "views": 5,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -208,13 +246,13 @@
    "titulo": "O placar aberto — concurso 3845",
    "concurso": 3845,
    "estilo_legenda": "prova_social",
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0,
-   "reach": 2,
-   "views": 3,
+   "reach": 3,
+   "views": 6,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 0
+   "total_interactions": 1
   },
   {
    "id": "18130587449476549",
@@ -227,8 +265,8 @@
    "estilo_legenda": null,
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 2,
-   "views": 2,
+   "reach": 3,
+   "views": 4,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -1147,40 +1185,6 @@
    "comentarios": 0,
    "reach": 4,
    "views": 7,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 2
-  },
-  {
-   "id": "18137955790635224",
-   "data": "2026-10-28T01:40:51+0000",
-   "link": "https://www.instagram.com/p/DfBRkLgDY-Q/",
-   "tipo": "Imagem",
-   "conteudo": "Jogo do dia",
-   "titulo": "13 jogos para o concurso 3816 — o que os dados mostram",
-   "concurso": 3816,
-   "estilo_legenda": "informativo",
-   "curtidas": 2,
-   "comentarios": 0,
-   "reach": 4,
-   "views": 10,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 2
-  },
-  {
-   "id": "18038365814844389",
-   "data": "2026-10-28T01:40:31+0000",
-   "link": "https://www.instagram.com/reel/DfBRhKBlD6o/",
-   "tipo": "Reel",
-   "conteudo": "Resultado",
-   "titulo": "RESULTADO do concurso 3815 — 8 acertos",
-   "concurso": 3815,
-   "estilo_legenda": null,
-   "curtidas": 2,
-   "comentarios": 0,
-   "reach": 4,
-   "views": 11,
    "saved": 0,
    "shares": 0,
    "total_interactions": 2
