@@ -1,5 +1,5 @@
 {
- "atualizado": "05/12/2026 18:17",
+ "atualizado": "06/12/2026 18:16",
  "conta": "radar15br",
  "posts_total": 308,
  "seguidores": [
@@ -166,6 +166,10 @@
   {
    "data": "2026-12-05",
    "seguidores": 13
+  },
+  {
+   "data": "2026-12-06",
+   "seguidores": 13
   }
  ],
  "posts": [
@@ -248,8 +252,8 @@
    "estilo_legenda": "prova_social",
    "curtidas": 1,
    "comentarios": 0,
-   "reach": 3,
-   "views": 6,
+   "reach": 4,
+   "views": 7,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1
