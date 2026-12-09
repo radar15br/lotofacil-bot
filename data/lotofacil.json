@@ -122974,5 +122974,80 @@
   "ganhadores_15": 0,
   "rateios": {},
   "fonte": "espelho"
+ },
+ {
+  "concurso": 3847,
+  "data": "2026-12-06",
+  "dezenas": [
+   1,
+   2,
+   5,
+   8,
+   9,
+   11,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   20,
+   23,
+   24
+  ],
+  "acumulado": false,
+  "ganhadores_15": 0,
+  "rateios": {},
+  "fonte": "espelho"
+ },
+ {
+  "concurso": 3848,
+  "data": "2026-12-07",
+  "dezenas": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   10,
+   13,
+   14,
+   16,
+   17,
+   19,
+   22,
+   23,
+   25
+  ],
+  "acumulado": false,
+  "ganhadores_15": 0,
+  "rateios": {},
+  "fonte": "espelho"
+ },
+ {
+  "concurso": 3849,
+  "data": "2026-12-08",
+  "dezenas": [
+   1,
+   2,
+   5,
+   8,
+   10,
+   11,
+   12,
+   14,
+   15,
+   16,
+   18,
+   19,
+   20,
+   21,
+   23
+  ],
+  "acumulado": false,
+  "ganhadores_15": 0,
+  "rateios": {},
+  "fonte": "espelho"
  }
 ]
