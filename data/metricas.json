@@ -1,7 +1,7 @@
 {
- "atualizado": "08/12/2026 21:05",
+ "atualizado": "10/12/2026 01:08",
  "conta": "radar15br",
- "posts_total": 308,
+ "posts_total": 310,
  "seguidores": [
   {
    "data": "2026-10-25",
@@ -178,9 +178,47 @@
   {
    "data": "2026-12-08",
    "seguidores": 15
+  },
+  {
+   "data": "2026-12-10",
+   "seguidores": 15
   }
  ],
  "posts": [
+  {
+   "id": "18031895639703057",
+   "data": "2026-12-09T01:53:18+0000",
+   "link": "https://www.instagram.com/p/DgtcYRGGjYx/",
+   "tipo": "Imagem",
+   "conteudo": "Jogo do dia",
+   "titulo": "🎯 13 JOGOS PRONTOS — CONCURSO 3850",
+   "concurso": 3850,
+   "estilo_legenda": "chamativo",
+   "curtidas": 1,
+   "comentarios": 0,
+   "reach": 4,
+   "views": 5,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1
+  },
+  {
+   "id": "18039763565856900",
+   "data": "2026-12-09T01:52:58+0000",
+   "link": "https://www.instagram.com/reel/DgtcUJgATcx/",
+   "tipo": "Reel",
+   "conteudo": "Resultado",
+   "titulo": "✅ 12 ACERTOS no concurso 3847",
+   "concurso": 3847,
+   "estilo_legenda": null,
+   "curtidas": 2,
+   "comentarios": 0,
+   "reach": 4,
+   "views": 8,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 2
+  },
   {
    "id": "18136365832823626",
    "data": "2026-12-05T03:50:04+0000",
@@ -1158,40 +1196,6 @@
    "conteudo": "Resultado",
    "titulo": "RESULTADO do concurso 3817 — 8 acertos",
    "concurso": 3817,
-   "estilo_legenda": null,
-   "curtidas": 2,
-   "comentarios": 0,
-   "reach": 4,
-   "views": 7,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 2
-  },
-  {
-   "id": "17912762385488774",
-   "data": "2026-10-29T07:18:56+0000",
-   "link": "https://www.instagram.com/p/DfEdDWflcbC/",
-   "tipo": "Imagem",
-   "conteudo": "Jogo do dia",
-   "titulo": "🎯 13 JOGOS PRONTOS — CONCURSO 3817",
-   "concurso": 3817,
-   "estilo_legenda": "chamativo",
-   "curtidas": 1,
-   "comentarios": 0,
-   "reach": 3,
-   "views": 8,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 1
-  },
-  {
-   "id": "17884722438522866",
-   "data": "2026-10-29T07:18:37+0000",
-   "link": "https://www.instagram.com/reel/DfEc_g1jn-f/",
-   "tipo": "Reel",
-   "conteudo": "Resultado",
-   "titulo": "RESULTADO do concurso 3816 — 9 acertos",
-   "concurso": 3816,
    "estilo_legenda": null,
    "curtidas": 2,
    "comentarios": 0,
