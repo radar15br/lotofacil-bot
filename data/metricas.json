@@ -1,5 +1,5 @@
 {
- "atualizado": "11/12/2026 03:36",
+ "atualizado": "12/12/2026 03:33",
  "conta": "radar15br",
  "posts_total": 312,
  "seguidores": [
@@ -186,6 +186,10 @@
   {
    "data": "2026-12-11",
    "seguidores": 15
+  },
+  {
+   "data": "2026-12-12",
+   "seguidores": 15
   }
  ],
  "posts": [
@@ -200,8 +204,8 @@
    "estilo_legenda": "informativo",
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 2,
+   "views": 2,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -215,13 +219,13 @@
    "titulo": "RESULTADO do concurso 3850 — 9 acertos",
    "concurso": 3850,
    "estilo_legenda": null,
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 2,
+   "views": 3,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 0
+   "total_interactions": 1
   },
   {
    "id": "18031895639703057",
