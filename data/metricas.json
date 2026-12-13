@@ -1,5 +1,5 @@
 {
- "atualizado": "12/12/2026 03:33",
+ "atualizado": "13/12/2026 02:13",
  "conta": "radar15br",
  "posts_total": 312,
  "seguidores": [
@@ -190,6 +190,10 @@
   {
    "data": "2026-12-12",
    "seguidores": 15
+  },
+  {
+   "data": "2026-12-13",
+   "seguidores": 15
   }
  ],
  "posts": [
@@ -204,8 +208,8 @@
    "estilo_legenda": "informativo",
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 2,
-   "views": 2,
+   "reach": 3,
+   "views": 3,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -289,8 +293,8 @@
    "estilo_legenda": null,
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 5,
-   "views": 7,
+   "reach": 6,
+   "views": 9,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
