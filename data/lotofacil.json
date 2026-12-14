@@ -123124,5 +123124,30 @@
   "ganhadores_15": 0,
   "rateios": {},
   "fonte": "espelho"
+ },
+ {
+  "concurso": 3853,
+  "data": "2026-12-13",
+  "dezenas": [
+   1,
+   2,
+   4,
+   5,
+   7,
+   9,
+   11,
+   14,
+   16,
+   17,
+   18,
+   20,
+   21,
+   23,
+   24
+  ],
+  "acumulado": false,
+  "ganhadores_15": 0,
+  "rateios": {},
+  "fonte": "espelho"
  }
 ]
