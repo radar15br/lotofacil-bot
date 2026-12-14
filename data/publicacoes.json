@@ -842,5 +842,15 @@
   "estilo_legenda": "chamativo",
   "id": "18006532869002006",
   "simulado": false
+ },
+ {
+  "concurso": 3854,
+  "quando": "2026-12-14 06:23",
+  "rede": "instagram",
+  "formato": "feed",
+  "estilo": "radar",
+  "estilo_legenda": "prova_social",
+  "id": "18103156028452419",
+  "simulado": false
  }
 ]
