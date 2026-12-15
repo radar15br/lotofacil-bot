@@ -1,7 +1,7 @@
 {
- "atualizado": "14/12/2026 01:27",
+ "atualizado": "15/12/2026 07:48",
  "conta": "radar15br",
- "posts_total": 315,
+ "posts_total": 318,
  "seguidores": [
   {
    "data": "2026-10-25",
@@ -198,9 +198,64 @@
   {
    "data": "2026-12-14",
    "seguidores": 15
+  },
+  {
+   "data": "2026-12-15",
+   "seguidores": 15
   }
  ],
  "posts": [
+  {
+   "id": "18150134986608610",
+   "data": "2026-12-15T10:20:06+0000",
+   "link": "https://www.instagram.com/p/Dg9zJaplGtK/",
+   "tipo": "Imagem",
+   "conteudo": "Jogo do dia",
+   "titulo": "13 jogos para o concurso 3855 — o que os dados mostram",
+   "concurso": 3855,
+   "estilo_legenda": "informativo",
+   "curtidas": 0,
+   "comentarios": 0,
+   "reach": 0,
+   "views": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
+  },
+  {
+   "id": "18116806871523773",
+   "data": "2026-12-15T10:19:47+0000",
+   "link": "https://www.instagram.com/reel/Dg9zFSBojEO/",
+   "tipo": "Reel",
+   "conteudo": "Resultado",
+   "titulo": "RESULTADO do concurso 3854 — 8 acertos",
+   "concurso": 3854,
+   "estilo_legenda": null,
+   "curtidas": 0,
+   "comentarios": 0,
+   "reach": 0,
+   "views": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
+  },
+  {
+   "id": "18103156028452419",
+   "data": "2026-12-14T06:23:47+0000",
+   "link": "https://www.instagram.com/p/Dg6zTqYICx_/",
+   "tipo": "Imagem",
+   "conteudo": "Jogo do dia",
+   "titulo": "O placar aberto — concurso 3854",
+   "concurso": 3854,
+   "estilo_legenda": "prova_social",
+   "curtidas": 0,
+   "comentarios": 0,
+   "reach": 4,
+   "views": 6,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
+  },
   {
    "id": "18006532869002006",
    "data": "2026-12-13T14:37:26+0000",
@@ -212,8 +267,8 @@
    "estilo_legenda": "chamativo",
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 2,
+   "views": 4,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -229,11 +284,11 @@
    "estilo_legenda": null,
    "curtidas": 1,
    "comentarios": 0,
-   "reach": 0,
-   "views": 1,
+   "reach": 2,
+   "views": 2,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 0
+   "total_interactions": 1
   },
   {
    "id": "18104929679544941",
@@ -247,7 +302,7 @@
    "curtidas": 0,
    "comentarios": 0,
    "reach": 3,
-   "views": 0,
+   "views": 3,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -263,8 +318,8 @@
    "estilo_legenda": null,
    "curtidas": 1,
    "comentarios": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 3,
+   "views": 4,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1
@@ -280,11 +335,11 @@
    "estilo_legenda": "chamativo",
    "curtidas": 1,
    "comentarios": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 4,
+   "views": 5,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 0
+   "total_interactions": 1
   },
   {
    "id": "18039763565856900",
@@ -298,10 +353,10 @@
    "curtidas": 2,
    "comentarios": 0,
    "reach": 4,
-   "views": 0,
+   "views": 8,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 0
+   "total_interactions": 2
   },
   {
    "id": "18136365832823626",
@@ -314,8 +369,8 @@
    "estilo_legenda": "chamativo",
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 4,
+   "views": 6,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -331,8 +386,8 @@
    "estilo_legenda": null,
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 6,
+   "views": 9,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -349,7 +404,7 @@
    "curtidas": 0,
    "comentarios": 0,
    "reach": 4,
-   "views": 0,
+   "views": 9,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -365,11 +420,11 @@
    "estilo_legenda": null,
    "curtidas": 1,
    "comentarios": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 4,
+   "views": 6,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 0
+   "total_interactions": 1
   },
   {
    "id": "17980794072148475",
@@ -382,11 +437,11 @@
    "estilo_legenda": "prova_social",
    "curtidas": 1,
    "comentarios": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 5,
+   "views": 9,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 0
+   "total_interactions": 1
   },
   {
    "id": "18130587449476549",
@@ -400,7 +455,7 @@
    "curtidas": 0,
    "comentarios": 0,
    "reach": 4,
-   "views": 0,
+   "views": 5,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -417,7 +472,7 @@
    "curtidas": 1,
    "comentarios": 0,
    "reach": 4,
-   "views": 0,
+   "views": 5,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1
@@ -434,7 +489,7 @@
    "curtidas": 1,
    "comentarios": 0,
    "reach": 4,
-   "views": 0,
+   "views": 4,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1
@@ -450,8 +505,8 @@
    "estilo_legenda": "informativo",
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 4,
+   "views": 6,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -467,7 +522,7 @@
    "estilo_legenda": null,
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 0,
+   "reach": 4,
    "views": 4,
    "saved": 0,
    "shares": 0,
@@ -484,8 +539,8 @@
    "estilo_legenda": "chamativo",
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 4,
+   "views": 7,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -501,7 +556,7 @@
    "estilo_legenda": null,
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 0,
+   "reach": 4,
    "views": 5,
    "saved": 0,
    "shares": 0,
@@ -518,8 +573,8 @@
    "estilo_legenda": "informativo",
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 4,
+   "views": 4,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -535,7 +590,7 @@
    "estilo_legenda": null,
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 0,
+   "reach": 5,
    "views": 5,
    "saved": 0,
    "shares": 0,
@@ -552,8 +607,8 @@
    "estilo_legenda": "prova_social",
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 5,
+   "views": 6,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -569,8 +624,8 @@
    "estilo_legenda": null,
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 4,
+   "views": 6,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -586,8 +641,8 @@
    "estilo_legenda": "chamativo",
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 4,
+   "views": 5,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -603,7 +658,7 @@
    "estilo_legenda": null,
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 0,
+   "reach": 4,
    "views": 4,
    "saved": 0,
    "shares": 0,
@@ -620,8 +675,8 @@
    "estilo_legenda": "informativo",
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 3,
+   "views": 4,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -637,8 +692,8 @@
    "estilo_legenda": null,
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 3,
+   "views": 4,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -654,8 +709,8 @@
    "estilo_legenda": "prova_social",
    "curtidas": 2,
    "comentarios": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 4,
+   "views": 7,
    "saved": 0,
    "shares": 0,
    "total_interactions": 2
@@ -671,7 +726,7 @@
    "estilo_legenda": null,
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 0,
+   "reach": 4,
    "views": 9,
    "saved": 0,
    "shares": 0,
@@ -688,8 +743,8 @@
    "estilo_legenda": "chamativo",
    "curtidas": 1,
    "comentarios": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 4,
+   "views": 5,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1
@@ -705,11 +760,11 @@
    "estilo_legenda": null,
    "curtidas": 1,
    "comentarios": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 4,
+   "views": 5,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 0
+   "total_interactions": 1
   },
   {
    "id": "18026194643719808",
@@ -722,8 +777,8 @@
    "estilo_legenda": "informativo",
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 3,
+   "views": 3,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -739,11 +794,11 @@
    "estilo_legenda": null,
    "curtidas": 1,
    "comentarios": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 3,
+   "views": 4,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 0
+   "total_interactions": 1
   },
   {
    "id": "18106716758364904",
@@ -756,8 +811,8 @@
    "estilo_legenda": "prova_social",
    "curtidas": 1,
    "comentarios": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 4,
+   "views": 8,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1
@@ -773,7 +828,7 @@
    "estilo_legenda": null,
    "curtidas": 1,
    "comentarios": 0,
-   "reach": 0,
+   "reach": 2,
    "views": 6,
    "saved": 0,
    "shares": 0,
@@ -790,8 +845,8 @@
    "estilo_legenda": "chamativo",
    "curtidas": 2,
    "comentarios": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 2,
+   "views": 3,
    "saved": 0,
    "shares": 0,
    "total_interactions": 2
@@ -807,7 +862,7 @@
    "estilo_legenda": null,
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 0,
+   "reach": 2,
    "views": 3,
    "saved": 0,
    "shares": 0,
@@ -824,8 +879,8 @@
    "estilo_legenda": "informativo",
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 2,
+   "views": 4,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -841,8 +896,8 @@
    "estilo_legenda": null,
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 3,
+   "views": 5,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -858,8 +913,8 @@
    "estilo_legenda": "prova_social",
    "curtidas": 1,
    "comentarios": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 2,
+   "views": 3,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1
@@ -875,8 +930,8 @@
    "estilo_legenda": null,
    "curtidas": 1,
    "comentarios": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 2,
+   "views": 4,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1
@@ -892,11 +947,11 @@
    "estilo_legenda": "chamativo",
    "curtidas": 1,
    "comentarios": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 4,
+   "views": 8,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 0
+   "total_interactions": 1
   },
   {
    "id": "18066071792523699",
@@ -910,10 +965,10 @@
    "curtidas": 1,
    "comentarios": 0,
    "reach": 4,
-   "views": 0,
+   "views": 10,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 0
+   "total_interactions": 1
   },
   {
    "id": "18101861687416807",
@@ -927,7 +982,7 @@
    "curtidas": 0,
    "comentarios": 0,
    "reach": 4,
-   "views": 0,
+   "views": 5,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -944,10 +999,10 @@
    "curtidas": 2,
    "comentarios": 0,
    "reach": 5,
-   "views": 0,
+   "views": 6,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 0
+   "total_interactions": 2
   },
   {
    "id": "17973900458960717",
@@ -960,11 +1015,11 @@
    "estilo_legenda": "prova_social",
    "curtidas": 1,
    "comentarios": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 4,
+   "views": 6,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 0
+   "total_interactions": 1
   },
   {
    "id": "18132658030892681",
@@ -978,7 +1033,7 @@
    "curtidas": 1,
    "comentarios": 0,
    "reach": 5,
-   "views": 0,
+   "views": 12,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1
@@ -994,8 +1049,8 @@
    "estilo_legenda": "chamativo",
    "curtidas": 2,
    "comentarios": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 4,
+   "views": 5,
    "saved": 0,
    "shares": 0,
    "total_interactions": 2
@@ -1011,8 +1066,8 @@
    "estilo_legenda": null,
    "curtidas": 1,
    "comentarios": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 5,
+   "views": 5,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1
@@ -1028,8 +1083,8 @@
    "estilo_legenda": "informativo",
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 4,
+   "views": 7,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -1049,7 +1104,7 @@
    "views": 7,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 0
+   "total_interactions": 1
   },
   {
    "id": "18136689955674623",
@@ -1062,8 +1117,8 @@
    "estilo_legenda": "prova_social",
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 4,
+   "views": 4,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -1079,8 +1134,8 @@
    "estilo_legenda": null,
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 3,
+   "views": 8,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -1096,8 +1151,8 @@
    "estilo_legenda": "chamativo",
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 3,
+   "views": 3,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -1113,8 +1168,8 @@
    "estilo_legenda": null,
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 3,
+   "views": 3,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -1130,11 +1185,11 @@
    "estilo_legenda": "informativo",
    "curtidas": 1,
    "comentarios": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 4,
+   "views": 10,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 0
+   "total_interactions": 1
   },
   {
    "id": "17884051497627137",
@@ -1147,7 +1202,7 @@
    "estilo_legenda": null,
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 0,
+   "reach": 3,
    "views": 6,
    "saved": 0,
    "shares": 0,
@@ -1164,62 +1219,11 @@
    "estilo_legenda": "prova_social",
    "curtidas": 1,
    "comentarios": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 4,
+   "views": 7,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1
-  },
-  {
-   "id": "18501853159103108",
-   "data": "2026-11-04T07:38:18+0000",
-   "link": "https://www.instagram.com/reel/DfT8A87AbEV/",
-   "tipo": "Reel",
-   "conteudo": "Resultado",
-   "titulo": "RESULTADO do concurso 3820 — 10 acertos",
-   "concurso": 3820,
-   "estilo_legenda": null,
-   "curtidas": 1,
-   "comentarios": 0,
-   "reach": 0,
-   "views": 0,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 1
-  },
-  {
-   "id": "18115835408607331",
-   "data": "2026-11-02T07:49:48+0000",
-   "link": "https://www.instagram.com/p/DfOzxBcFDKt/",
-   "tipo": "Imagem",
-   "conteudo": "Jogo do dia",
-   "titulo": "🎯 13 JOGOS PRONTOS — CONCURSO 3820",
-   "concurso": 3820,
-   "estilo_legenda": "chamativo",
-   "curtidas": 1,
-   "comentarios": 0,
-   "reach": 0,
-   "views": 0,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0
-  },
-  {
-   "id": "17989233197884849",
-   "data": "2026-11-02T07:49:30+0000",
-   "link": "https://www.instagram.com/reel/DfOztYlDOxQ/",
-   "tipo": "Reel",
-   "conteudo": "Resultado",
-   "titulo": "✅ 11 ACERTOS no concurso 3819",
-   "concurso": 3819,
-   "estilo_legenda": null,
-   "curtidas": 1,
-   "comentarios": 0,
-   "reach": 0,
-   "views": 0,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0
   }
  ],
  "avisos": []
