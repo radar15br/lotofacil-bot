@@ -1,7 +1,7 @@
 {
- "atualizado": "16/12/2026 18:43",
+ "atualizado": "17/12/2026 15:25",
  "conta": "radar15br",
- "posts_total": 318,
+ "posts_total": 320,
  "seguidores": [
   {
    "data": "2026-10-25",
@@ -206,9 +206,47 @@
   {
    "data": "2026-12-16",
    "seguidores": 15
+  },
+  {
+   "data": "2026-12-17",
+   "seguidores": 15
   }
  ],
  "posts": [
+  {
+   "id": "18106908668638712",
+   "data": "2026-12-17T02:48:25+0000",
+   "link": "https://www.instagram.com/p/DhCJCiWDiv9/",
+   "tipo": "Imagem",
+   "conteudo": "Jogo do dia",
+   "titulo": "O placar aberto — concurso 3857",
+   "concurso": 3857,
+   "estilo_legenda": "prova_social",
+   "curtidas": 0,
+   "comentarios": 0,
+   "reach": 1,
+   "views": 1,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
+  },
+  {
+   "id": "18031707029704164",
+   "data": "2026-12-17T02:47:59+0000",
+   "link": "https://www.instagram.com/reel/DhCI9kpBynq/",
+   "tipo": "Reel",
+   "conteudo": "Resultado",
+   "titulo": "RESULTADO do concurso 3855 — 9 acertos",
+   "concurso": 3855,
+   "estilo_legenda": null,
+   "curtidas": 0,
+   "comentarios": 0,
+   "reach": 1,
+   "views": 1,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
+  },
   {
    "id": "18150134986608610",
    "data": "2026-12-15T10:20:06+0000",
@@ -288,8 +326,8 @@
    "estilo_legenda": null,
    "curtidas": 1,
    "comentarios": 0,
-   "reach": 2,
-   "views": 2,
+   "reach": 3,
+   "views": 3,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1
@@ -322,8 +360,8 @@
    "estilo_legenda": null,
    "curtidas": 1,
    "comentarios": 0,
-   "reach": 3,
-   "views": 4,
+   "reach": 4,
+   "views": 5,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1
@@ -1191,40 +1229,6 @@
    "comentarios": 0,
    "reach": 4,
    "views": 10,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 1
-  },
-  {
-   "id": "17884051497627137",
-   "data": "2026-11-05T08:02:13+0000",
-   "link": "https://www.instagram.com/reel/DfWjjCjkTzD/",
-   "tipo": "Reel",
-   "conteudo": "Resultado",
-   "titulo": "RESULTADO do concurso 3821 — 8 acertos",
-   "concurso": 3821,
-   "estilo_legenda": null,
-   "curtidas": 0,
-   "comentarios": 0,
-   "reach": 3,
-   "views": 6,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0
-  },
-  {
-   "id": "18035454737899828",
-   "data": "2026-11-04T07:38:37+0000",
-   "link": "https://www.instagram.com/p/DfT8EyvlYOg/",
-   "tipo": "Imagem",
-   "conteudo": "Jogo do dia",
-   "titulo": "O placar aberto — concurso 3821",
-   "concurso": 3821,
-   "estilo_legenda": "prova_social",
-   "curtidas": 1,
-   "comentarios": 0,
-   "reach": 4,
-   "views": 7,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1
