@@ -894,5 +894,26 @@
   "estilo_legenda": "prova_social",
   "id": "18106908668638712",
   "simulado": false
+ },
+ {
+  "concurso": 3857,
+  "quando": "2026-12-18 06:50",
+  "rede": "instagram",
+  "formato": "resultado",
+  "estilo": "radar",
+  "acertos": 8,
+  "simulado": false,
+  "tipo": "reel",
+  "id": "18670785856057234"
+ },
+ {
+  "concurso": 3858,
+  "quando": "2026-12-18 06:51",
+  "rede": "instagram",
+  "formato": "feed",
+  "estilo": "radar",
+  "estilo_legenda": "informativo",
+  "id": "17890761375505367",
+  "simulado": false
  }
 ]
