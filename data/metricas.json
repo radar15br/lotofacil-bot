@@ -1,7 +1,7 @@
 {
- "atualizado": "17/12/2026 15:25",
+ "atualizado": "18/12/2026 15:07",
  "conta": "radar15br",
- "posts_total": 320,
+ "posts_total": 322,
  "seguidores": [
   {
    "data": "2026-10-25",
@@ -210,9 +210,47 @@
   {
    "data": "2026-12-17",
    "seguidores": 15
+  },
+  {
+   "data": "2026-12-18",
+   "seguidores": 15
   }
  ],
  "posts": [
+  {
+   "id": "17890761375505367",
+   "data": "2026-12-18T06:51:06+0000",
+   "link": "https://www.instagram.com/p/DhFJnRGHAK_/",
+   "tipo": "Imagem",
+   "conteudo": "Jogo do dia",
+   "titulo": "13 jogos para o concurso 3858 — o que os dados mostram",
+   "concurso": 3858,
+   "estilo_legenda": "informativo",
+   "curtidas": 0,
+   "comentarios": 0,
+   "reach": 2,
+   "views": 7,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
+  },
+  {
+   "id": "18670785856057234",
+   "data": "2026-12-18T06:50:46+0000",
+   "link": "https://www.instagram.com/reel/DhFJjZ-BPvS/",
+   "tipo": "Reel",
+   "conteudo": "Resultado",
+   "titulo": "RESULTADO do concurso 3857 — 8 acertos",
+   "concurso": 3857,
+   "estilo_legenda": null,
+   "curtidas": 0,
+   "comentarios": 0,
+   "reach": 2,
+   "views": 2,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
+  },
   {
    "id": "18106908668638712",
    "data": "2026-12-17T02:48:25+0000",
@@ -224,8 +262,8 @@
    "estilo_legenda": "prova_social",
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 1,
-   "views": 1,
+   "reach": 3,
+   "views": 3,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -241,8 +279,8 @@
    "estilo_legenda": null,
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 1,
-   "views": 1,
+   "reach": 3,
+   "views": 4,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -1198,40 +1236,6 @@
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
-  },
-  {
-   "id": "18119039005813898",
-   "data": "2026-11-06T08:03:22+0000",
-   "link": "https://www.instagram.com/reel/DfZId5ZCEl_/",
-   "tipo": "Reel",
-   "conteudo": "Resultado",
-   "titulo": "RESULTADO do concurso 3822 — 7 acertos",
-   "concurso": 3822,
-   "estilo_legenda": null,
-   "curtidas": 0,
-   "comentarios": 0,
-   "reach": 3,
-   "views": 3,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0
-  },
-  {
-   "id": "18104648336529781",
-   "data": "2026-11-05T08:02:34+0000",
-   "link": "https://www.instagram.com/p/DfWjm9_FvBq/",
-   "tipo": "Imagem",
-   "conteudo": "Jogo do dia",
-   "titulo": "13 jogos para o concurso 3822 — o que os dados mostram",
-   "concurso": 3822,
-   "estilo_legenda": "informativo",
-   "curtidas": 1,
-   "comentarios": 0,
-   "reach": 4,
-   "views": 10,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 1
   }
  ],
  "avisos": []
