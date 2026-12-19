@@ -1,7 +1,7 @@
 {
- "atualizado": "18/12/2026 15:07",
+ "atualizado": "19/12/2026 14:37",
  "conta": "radar15br",
- "posts_total": 322,
+ "posts_total": 323,
  "seguidores": [
   {
    "data": "2026-10-25",
@@ -214,9 +214,47 @@
   {
    "data": "2026-12-18",
    "seguidores": 15
+  },
+  {
+   "data": "2026-12-19",
+   "seguidores": 15
   }
  ],
  "posts": [
+  {
+   "id": "18141328711644836",
+   "data": "2026-12-19T01:39:32+0000",
+   "link": "https://www.instagram.com/p/DhHKwGLkSUK/",
+   "tipo": "Imagem",
+   "conteudo": "Jogo do dia",
+   "titulo": "🎯 13 JOGOS PRONTOS — CONCURSO 3859",
+   "concurso": 3859,
+   "estilo_legenda": "chamativo",
+   "curtidas": 0,
+   "comentarios": 0,
+   "reach": 3,
+   "views": 7,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
+  },
+  {
+   "id": "17964648378024508",
+   "data": "2026-12-19T01:39:10+0000",
+   "link": "https://www.instagram.com/reel/DhHKsSqoKcZ/",
+   "tipo": "Reel",
+   "conteudo": "Resultado",
+   "titulo": "RESULTADO do concurso 3858 — 9 acertos",
+   "concurso": 3858,
+   "estilo_legenda": null,
+   "curtidas": 0,
+   "comentarios": 0,
+   "reach": 2,
+   "views": 6,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
+  },
   {
    "id": "17890761375505367",
    "data": "2026-12-18T06:51:06+0000",
@@ -1199,40 +1237,6 @@
    "comentarios": 0,
    "reach": 4,
    "views": 4,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0
-  },
-  {
-   "id": "17955926349339846",
-   "data": "2026-11-07T07:23:33+0000",
-   "link": "https://www.instagram.com/reel/DfbotqWjz9t/",
-   "tipo": "Reel",
-   "conteudo": "Resultado",
-   "titulo": "RESULTADO do concurso 3823 — 6 acertos",
-   "concurso": 3823,
-   "estilo_legenda": null,
-   "curtidas": 0,
-   "comentarios": 0,
-   "reach": 3,
-   "views": 8,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0
-  },
-  {
-   "id": "18077668613744191",
-   "data": "2026-11-06T08:03:42+0000",
-   "link": "https://www.instagram.com/p/DfZIiYIm6aU/",
-   "tipo": "Imagem",
-   "conteudo": "Jogo do dia",
-   "titulo": "🎯 13 JOGOS PRONTOS — CONCURSO 3823",
-   "concurso": 3823,
-   "estilo_legenda": "chamativo",
-   "curtidas": 0,
-   "comentarios": 0,
-   "reach": 3,
-   "views": 3,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
