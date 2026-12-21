@@ -1,7 +1,7 @@
 {
- "atualizado": "20/12/2026 14:44",
+ "atualizado": "21/12/2026 18:40",
  "conta": "radar15br",
- "posts_total": 323,
+ "posts_total": 325,
  "seguidores": [
   {
    "data": "2026-10-25",
@@ -222,9 +222,47 @@
   {
    "data": "2026-12-20",
    "seguidores": 15
+  },
+  {
+   "data": "2026-12-21",
+   "seguidores": 15
   }
  ],
  "posts": [
+  {
+   "id": "17971074246253232",
+   "data": "2026-12-21T07:28:38+0000",
+   "link": "https://www.instagram.com/p/DhM8Sv9kXWM/",
+   "tipo": "Imagem",
+   "conteudo": "Jogo do dia",
+   "titulo": "O placar aberto — concurso 3860",
+   "concurso": 3860,
+   "estilo_legenda": "prova_social",
+   "curtidas": 0,
+   "comentarios": 0,
+   "reach": 3,
+   "views": 10,
+   "saved": 1,
+   "shares": 0,
+   "total_interactions": 1
+  },
+  {
+   "id": "18149841508516339",
+   "data": "2026-12-21T07:28:17+0000",
+   "link": "https://www.instagram.com/reel/DhM8OkuuzA0/",
+   "tipo": "Reel",
+   "conteudo": "Resultado",
+   "titulo": "RESULTADO do concurso 3859 — 8 acertos",
+   "concurso": 3859,
+   "estilo_legenda": null,
+   "curtidas": 2,
+   "comentarios": 0,
+   "reach": 3,
+   "views": 8,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 2
+  },
   {
    "id": "18141328711644836",
    "data": "2026-12-19T01:39:32+0000",
@@ -236,8 +274,8 @@
    "estilo_legenda": "chamativo",
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 3,
-   "views": 7,
+   "reach": 4,
+   "views": 8,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -253,8 +291,8 @@
    "estilo_legenda": null,
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 2,
-   "views": 6,
+   "reach": 3,
+   "views": 8,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -270,8 +308,8 @@
    "estilo_legenda": "informativo",
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 2,
-   "views": 7,
+   "reach": 3,
+   "views": 8,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -1207,40 +1245,6 @@
    "comentarios": 0,
    "reach": 4,
    "views": 7,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0
-  },
-  {
-   "id": "17908127340355914",
-   "data": "2026-11-09T08:11:59+0000",
-   "link": "https://www.instagram.com/reel/Dfg31_fHJLa/",
-   "tipo": "Reel",
-   "conteudo": "Resultado",
-   "titulo": "RESULTADO do concurso 3824 — 9 acertos",
-   "concurso": 3824,
-   "estilo_legenda": null,
-   "curtidas": 1,
-   "comentarios": 0,
-   "reach": 4,
-   "views": 7,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 1
-  },
-  {
-   "id": "18136689955674623",
-   "data": "2026-11-07T07:23:52+0000",
-   "link": "https://www.instagram.com/p/DfboxWYlb-x/",
-   "tipo": "Imagem",
-   "conteudo": "Jogo do dia",
-   "titulo": "O placar aberto — concurso 3824",
-   "concurso": 3824,
-   "estilo_legenda": "prova_social",
-   "curtidas": 0,
-   "comentarios": 0,
-   "reach": 4,
-   "views": 4,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
