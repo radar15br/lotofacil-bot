@@ -1,7 +1,7 @@
 {
- "atualizado": "21/12/2026 18:40",
+ "atualizado": "22/12/2026 16:55",
  "conta": "radar15br",
- "posts_total": 325,
+ "posts_total": 327,
  "seguidores": [
   {
    "data": "2026-10-25",
@@ -226,9 +226,47 @@
   {
    "data": "2026-12-21",
    "seguidores": 15
+  },
+  {
+   "data": "2026-12-22",
+   "seguidores": 15
   }
  ],
  "posts": [
+  {
+   "id": "17871018675677420",
+   "data": "2026-12-22T03:31:45+0000",
+   "link": "https://www.instagram.com/p/DhPF-nvDfrv/",
+   "tipo": "Imagem",
+   "conteudo": "Jogo do dia",
+   "titulo": "13 jogos para o concurso 3861 — o que os dados mostram",
+   "concurso": 3861,
+   "estilo_legenda": "informativo",
+   "curtidas": 0,
+   "comentarios": 0,
+   "reach": 1,
+   "views": 1,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
+  },
+  {
+   "id": "17922096507263922",
+   "data": "2026-12-22T03:31:24+0000",
+   "link": "https://www.instagram.com/reel/DhPF6k1Tuhe/",
+   "tipo": "Reel",
+   "conteudo": "Resultado",
+   "titulo": "RESULTADO do concurso 3860 — 8 acertos",
+   "concurso": 3860,
+   "estilo_legenda": null,
+   "curtidas": 0,
+   "comentarios": 0,
+   "reach": 3,
+   "views": 3,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
+  },
   {
    "id": "17971074246253232",
    "data": "2026-12-21T07:28:38+0000",
@@ -257,8 +295,8 @@
    "estilo_legenda": null,
    "curtidas": 2,
    "comentarios": 0,
-   "reach": 3,
-   "views": 8,
+   "reach": 4,
+   "views": 9,
    "saved": 0,
    "shares": 0,
    "total_interactions": 2
@@ -1214,40 +1252,6 @@
    "saved": 0,
    "shares": 0,
    "total_interactions": 2
-  },
-  {
-   "id": "18133763254857648",
-   "data": "2026-11-10T08:33:18+0000",
-   "link": "https://www.instagram.com/reel/DfjfEEzAk_C/",
-   "tipo": "Reel",
-   "conteudo": "Resultado",
-   "titulo": "✅ 11 ACERTOS no concurso 3825",
-   "concurso": 3825,
-   "estilo_legenda": null,
-   "curtidas": 1,
-   "comentarios": 0,
-   "reach": 5,
-   "views": 5,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 1
-  },
-  {
-   "id": "18149680726570310",
-   "data": "2026-11-09T08:12:20+0000",
-   "link": "https://www.instagram.com/p/Dfg36ICFjFn/",
-   "tipo": "Imagem",
-   "conteudo": "Jogo do dia",
-   "titulo": "13 jogos para o concurso 3825 — o que os dados mostram",
-   "concurso": 3825,
-   "estilo_legenda": "informativo",
-   "curtidas": 0,
-   "comentarios": 0,
-   "reach": 4,
-   "views": 7,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0
   }
  ],
  "avisos": []
