@@ -1,7 +1,7 @@
 {
- "atualizado": "22/12/2026 16:55",
+ "atualizado": "23/12/2026 16:36",
  "conta": "radar15br",
- "posts_total": 327,
+ "posts_total": 329,
  "seguidores": [
   {
    "data": "2026-10-25",
@@ -230,9 +230,47 @@
   {
    "data": "2026-12-22",
    "seguidores": 15
+  },
+  {
+   "data": "2026-12-23",
+   "seguidores": 15
   }
  ],
  "posts": [
+  {
+   "id": "18161240878541952",
+   "data": "2026-12-23T07:27:51+0000",
+   "link": "https://www.instagram.com/p/DhSFyq8Fa1r/",
+   "tipo": "Imagem",
+   "conteudo": "Jogo do dia",
+   "titulo": "🎯 13 JOGOS PRONTOS — CONCURSO 3862",
+   "concurso": 3862,
+   "estilo_legenda": "chamativo",
+   "curtidas": 1,
+   "comentarios": 0,
+   "reach": 3,
+   "views": 4,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1
+  },
+  {
+   "id": "18114324467197636",
+   "data": "2026-12-23T07:27:30+0000",
+   "link": "https://www.instagram.com/reel/DhSFv18BIvW/",
+   "tipo": "Reel",
+   "conteudo": "Resultado",
+   "titulo": "RESULTADO do concurso 3861 — 7 acertos",
+   "concurso": 3861,
+   "estilo_legenda": null,
+   "curtidas": 1,
+   "comentarios": 0,
+   "reach": 3,
+   "views": 3,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1
+  },
   {
    "id": "17871018675677420",
    "data": "2026-12-22T03:31:45+0000",
@@ -242,13 +280,13 @@
    "titulo": "13 jogos para o concurso 3861 — o que os dados mostram",
    "concurso": 3861,
    "estilo_legenda": "informativo",
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0,
-   "reach": 1,
-   "views": 1,
+   "reach": 3,
+   "views": 3,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 0
+   "total_interactions": 1
   },
   {
    "id": "17922096507263922",
@@ -276,13 +314,13 @@
    "titulo": "O placar aberto — concurso 3860",
    "concurso": 3860,
    "estilo_legenda": "prova_social",
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0,
-   "reach": 3,
-   "views": 10,
+   "reach": 4,
+   "views": 13,
    "saved": 1,
    "shares": 0,
-   "total_interactions": 1
+   "total_interactions": 2
   },
   {
    "id": "18149841508516339",
@@ -347,7 +385,7 @@
    "curtidas": 0,
    "comentarios": 0,
    "reach": 3,
-   "views": 8,
+   "views": 9,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -1218,40 +1256,6 @@
    "saved": 0,
    "shares": 0,
    "total_interactions": 1
-  },
-  {
-   "id": "18132658030892681",
-   "data": "2026-11-11T07:53:09+0000",
-   "link": "https://www.instagram.com/reel/Dfl_SBwFO7h/",
-   "tipo": "Reel",
-   "conteudo": "Resultado",
-   "titulo": "RESULTADO do concurso 3826 — 10 acertos",
-   "concurso": 3826,
-   "estilo_legenda": null,
-   "curtidas": 1,
-   "comentarios": 0,
-   "reach": 5,
-   "views": 12,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 1
-  },
-  {
-   "id": "18120983200949522",
-   "data": "2026-11-10T08:33:39+0000",
-   "link": "https://www.instagram.com/p/DfjfJDOFn_j/",
-   "tipo": "Imagem",
-   "conteudo": "Jogo do dia",
-   "titulo": "🎯 13 JOGOS PRONTOS — CONCURSO 3826",
-   "concurso": 3826,
-   "estilo_legenda": "chamativo",
-   "curtidas": 2,
-   "comentarios": 0,
-   "reach": 4,
-   "views": 5,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 2
   }
  ],
  "avisos": []
