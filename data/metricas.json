@@ -1,7 +1,7 @@
 {
- "atualizado": "24/12/2026 16:31",
+ "atualizado": "25/12/2026 16:18",
  "conta": "radar15br",
- "posts_total": 331,
+ "posts_total": 333,
  "seguidores": [
   {
    "data": "2026-10-25",
@@ -238,9 +238,47 @@
   {
    "data": "2026-12-24",
    "seguidores": 15
+  },
+  {
+   "data": "2026-12-25",
+   "seguidores": 15
   }
  ],
  "posts": [
+  {
+   "id": "17971546803246294",
+   "data": "2026-12-25T07:49:46+0000",
+   "link": "https://www.instagram.com/p/DhXR48zEx2d/",
+   "tipo": "Imagem",
+   "conteudo": "Jogo do dia",
+   "titulo": "13 jogos para o concurso 3864 — o que os dados mostram",
+   "concurso": 3864,
+   "estilo_legenda": "informativo",
+   "curtidas": 0,
+   "comentarios": 0,
+   "reach": 2,
+   "views": 3,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
+  },
+  {
+   "id": "18031505609946379",
+   "data": "2026-12-25T07:49:24+0000",
+   "link": "https://www.instagram.com/reel/DhXR1l0Mwf3/",
+   "tipo": "Reel",
+   "conteudo": "Resultado",
+   "titulo": "RESULTADO do concurso 3863 — 10 acertos",
+   "concurso": 3863,
+   "estilo_legenda": null,
+   "curtidas": 1,
+   "comentarios": 0,
+   "reach": 3,
+   "views": 3,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1
+  },
   {
    "id": "18121007375166238",
    "data": "2026-12-24T07:34:40+0000",
@@ -269,8 +307,8 @@
    "estilo_legenda": null,
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 2,
-   "views": 1,
+   "reach": 3,
+   "views": 3,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -1226,40 +1264,6 @@
    "saved": 0,
    "shares": 0,
    "total_interactions": 1
-  },
-  {
-   "id": "18066071792523699",
-   "data": "2026-11-13T02:28:32+0000",
-   "link": "https://www.instagram.com/reel/DfqjuJ-lqVF/",
-   "tipo": "Reel",
-   "conteudo": "Resultado",
-   "titulo": "✅ 11 ACERTOS no concurso 3828",
-   "concurso": 3828,
-   "estilo_legenda": null,
-   "curtidas": 1,
-   "comentarios": 0,
-   "reach": 4,
-   "views": 10,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 1
-  },
-  {
-   "id": "18101861687416807",
-   "data": "2026-11-12T08:29:47+0000",
-   "link": "https://www.instagram.com/p/DfooSfUG1ng/",
-   "tipo": "Imagem",
-   "conteudo": "Jogo do dia",
-   "titulo": "13 jogos para o concurso 3828 — o que os dados mostram",
-   "concurso": 3828,
-   "estilo_legenda": "informativo",
-   "curtidas": 0,
-   "comentarios": 0,
-   "reach": 4,
-   "views": 5,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0
   }
  ],
  "avisos": []
