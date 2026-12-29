@@ -1,7 +1,7 @@
 {
- "atualizado": "28/12/2026 20:22",
+ "atualizado": "29/12/2026 17:47",
  "conta": "radar15br",
- "posts_total": 335,
+ "posts_total": 337,
  "seguidores": [
   {
    "data": "2026-10-25",
@@ -254,9 +254,47 @@
   {
    "data": "2026-12-28",
    "seguidores": 15
+  },
+  {
+   "data": "2026-12-29",
+   "seguidores": 15
   }
  ],
  "posts": [
+  {
+   "id": "17938141680425661",
+   "data": "2026-12-29T04:26:11+0000",
+   "link": "https://www.instagram.com/p/DhhNxixGxDi/",
+   "tipo": "Imagem",
+   "conteudo": "Jogo do dia",
+   "titulo": "O placar aberto — concurso 3866",
+   "concurso": 3866,
+   "estilo_legenda": "prova_social",
+   "curtidas": 1,
+   "comentarios": 0,
+   "reach": 2,
+   "views": 5,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1
+  },
+  {
+   "id": "18138812107665815",
+   "data": "2026-12-29T04:25:51+0000",
+   "link": "https://www.instagram.com/reel/DhhNuikh6KJ/",
+   "tipo": "Reel",
+   "conteudo": "Resultado",
+   "titulo": "RESULTADO do concurso 3865 — 8 acertos",
+   "concurso": 3865,
+   "estilo_legenda": null,
+   "curtidas": 1,
+   "comentarios": 0,
+   "reach": 1,
+   "views": 2,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1
+  },
   {
    "id": "18480281284141516",
    "data": "2026-12-28T22:58:20+0000",
@@ -268,8 +306,8 @@
    "estilo_legenda": "chamativo",
    "curtidas": 1,
    "comentarios": 0,
-   "reach": 1,
-   "views": 1,
+   "reach": 2,
+   "views": 2,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1
@@ -439,7 +477,7 @@
    "curtidas": 1,
    "comentarios": 0,
    "reach": 4,
-   "views": 19,
+   "views": 20,
    "saved": 1,
    "shares": 0,
    "total_interactions": 2
@@ -1242,40 +1280,6 @@
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
-  },
-  {
-   "id": "17913522132303807",
-   "data": "2026-11-16T08:08:59+0000",
-   "link": "https://www.instagram.com/reel/Dfy5EdCFcCn/",
-   "tipo": "Reel",
-   "conteudo": "Resultado",
-   "titulo": "RESULTADO do concurso 3830 — 10 acertos",
-   "concurso": 3830,
-   "estilo_legenda": null,
-   "curtidas": 0,
-   "comentarios": 0,
-   "reach": 3,
-   "views": 5,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0
-  },
-  {
-   "id": "18103999973528858",
-   "data": "2026-11-14T07:43:29+0000",
-   "link": "https://www.instagram.com/p/DftslRhlvtv/",
-   "tipo": "Imagem",
-   "conteudo": "Jogo do dia",
-   "titulo": "O placar aberto — concurso 3830",
-   "concurso": 3830,
-   "estilo_legenda": "prova_social",
-   "curtidas": 1,
-   "comentarios": 0,
-   "reach": 2,
-   "views": 3,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 1
   }
  ],
  "avisos": []
