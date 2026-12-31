@@ -1104,5 +1104,26 @@
   "estilo_legenda": "informativo",
   "id": "18224870074358039",
   "simulado": false
+ },
+ {
+  "concurso": 3867,
+  "quando": "2026-12-31 21:54",
+  "rede": "instagram",
+  "formato": "resultado",
+  "estilo": "radar",
+  "acertos": 12,
+  "simulado": false,
+  "tipo": "reel",
+  "id": "17956886244055074"
+ },
+ {
+  "concurso": 3868,
+  "quando": "2026-12-31 21:55",
+  "rede": "instagram",
+  "formato": "feed",
+  "estilo": "radar",
+  "estilo_legenda": "chamativo",
+  "id": "18476705305184801",
+  "simulado": false
  }
 ]
